@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Chat Application</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="chat-container">
+
+        <!-- Chat Header -->
+       <div class="chat-header">
+    <h2>My Chat App</h2>
+    <p>Welcome to your chat application!</p>
+    <button id="clearBtn">Clear Chat</button>
+</div>
+<div class="search-container">
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="🔍 Search messages..."
+    >
+</div>
+
+        <!-- Chat Messages -->
+        <div class="chat-box" id="chatBox">
+
+            <div class="message received">
+                <p>Hello! Welcome to our chat.</p>
+                <span>Bot</span>
+            </div>
+
+        </div>
+        <div id="typingIndicator" class="typing-indicator">
+    Cyber Bot is typing...
+    <span class="typing-dots">● ● ●</span>
+</div>
+
+        <!-- Message Input -->
+        <div class="chat-input">
+
+            <input
+                type="text"
+                id="messageInput"
+                placeholder="Type your message..."
+            >
+
+            <button id="sendBtn">Send</button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
